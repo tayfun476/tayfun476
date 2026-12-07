@@ -2,43 +2,41 @@
   <img src="assets/tayfun-architect-banner.jpg" alt="Tayfun Taşkın — Full-Stack Developer & E-Commerce Architect" width="100%" />
 </p>
 
-<h1 align="center">Merhaba, ben Tayfun Taşkın 👋</h1>
+<h1 align="center">Hi, I'm Tayfun Taşkın 👋</h1>
 
 <p align="center">
-  <strong>Full-Stack Geliştirici · E-Ticaret &amp; PrestaShop Mimarı · Sunucu Güvenliği &amp; Açık Kaynak Üreticisi · Yazar</strong>
+  <strong>Full-Stack Developer · E-Commerce &amp; PrestaShop Architect · Server Security Open-Source Creator · Author</strong><br/>
+  <sub><em>Full-Stack Geliştirici · E-Ticaret &amp; PrestaShop Mimarı · Sunucu Güvenliği &amp; Açık Kaynak Üreticisi · Yazar</em></sub>
 </p>
 
 <p align="center">
-  <a href="https://tayfuntaskin.com.tr"><img src="https://img.shields.io/badge/Web_Sitesi-tayfuntaskin.com.tr-F89C81?style=for-the-badge&logo=googlechrome&logoColor=16141A" alt="Web Sitesi" /></a>
-  <a href="https://tayfuntaskin.com.tr/yazilimlar"><img src="https://img.shields.io/badge/Açık_Kaynak-Yazılımlar-231C28?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Yazılımlar" /></a>
-  <a href="https://tayfuntaskin.com.tr/blog"><img src="https://img.shields.io/badge/Teknik_Notlar-Blog-6B5E72?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Blog" /></a>
-  <a href="https://tayfuntaskin.com.tr/kitap"><img src="https://img.shields.io/badge/Yayınlar-Kitaplarım-1F1724?style=for-the-badge&logo=bookstack&logoColor=F89C81" alt="Kitaplar" /></a>
+  <a href="https://tayfuntaskin.com.tr"><img src="https://img.shields.io/badge/Website-tayfuntaskin.com.tr-F89C81?style=for-the-badge&logo=googlechrome&logoColor=16141A" alt="Website" /></a>
+  <a href="https://tayfuntaskin.com.tr/yazilimlar"><img src="https://img.shields.io/badge/Open_Source-Software-231C28?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" /></a>
+  <a href="https://tayfuntaskin.com.tr/blog"><img src="https://img.shields.io/badge/Tech_Notes-Blog-6B5E72?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Blog" /></a>
+  <a href="https://tayfuntaskin.com.tr/kitap"><img src="https://img.shields.io/badge/Books-Publications-1F1724?style=for-the-badge&logo=bookstack&logoColor=F89C81" alt="Books" /></a>
 </p>
 
 ---
 
-### Hakkımda
+### About / Hakkımda
 
-Kurumsal web platformları, yüksek trafikli **PrestaShop** e-ticaret mimarileri, **CyberPanel / OpenLiteSpeed** sunucu güvenliği araçları ve dönüşüm odaklı kullanıcı arayüzleri geliştiriyorum. Teknoloji üretiminin yanında edebiyat ve e-ticaret üzerine kitaplar (*Kötülük Yok*, *Yeni Nesil E-Ticaret*) ve teknik makaleler kaleme alıyorum.
+**EN:** I design and build high-traffic **PrestaShop** e-commerce architectures, **CyberPanel / OpenLiteSpeed** server security modules, custom PHP 8.3 & Python web platforms, and conversion-focused UI/UX systems. Alongside engineering, I author books (*Kötülük Yok*, *Yeni Nesil E-Ticaret 2027*) and deep-dive technical guides.
 
-- 🛡️ **Güncel Açık Kaynak Odağı:** [CyberPanel Security Shield v4.0 & Pro Enterprise Suite](https://github.com/tayfun476/cyberpanel-security-shield) — 3 Katmanlı Yapay Zeka (AI) Bot Engelleyici, Rootkit & CPU Guard
-- 🛒 **E-Ticaret & Mimari:** PrestaShop 8/9 CQRS modül geliştirme, ERP/XML entegrasyonları ve teknik SEO
-- ✍️ **Yazarlık & Blog:** [tayfuntaskin.com.tr/blog](https://tayfuntaskin.com.tr/blog)
-- 📍 **Konum:** İstanbul, Türkiye
+**TR:** Yüksek trafikli **PrestaShop** e-ticaret mimarileri, **CyberPanel / OpenLiteSpeed** sunucu güvenliği araçları, özel PHP 8.3 & Python web platformları ve dönüşüm odaklı arayüz sistemleri geliştiriyorum. Teknoloji üretiminin yanında edebiyat ve e-ticaret üzerine kitaplar (*Kötülük Yok*, *Yeni Nesil E-Ticaret 2027*) kaleme alıyorum.
 
 ---
 
-### Öne Çıkan Açık Kaynak Projeler
+### Featured Open-Source Projects / Öne Çıkan Açık Kaynak Projeler
 
-| Proje | Açıklama | Sürüm | Bağlantı |
+| Project / Proje | Description / Açıklama | Version | Repository |
 | :--- | :--- | :---: | :---: |
-| **CyberPanel Security Shield & AI Bot Blocker** | OpenLiteSpeed `.htaccess` edge katmanında 49+ yapay zeka/SEO botunu PHP tetiklenmeden engelleyen 3 katmanlı güvenlik, Rootkit tarama, CPU Guard ve Pro Enterprise Suite paketi. | `v4.0.0` | [Depoyu İncele →](https://github.com/tayfun476/cyberpanel-security-shield) |
-| **PrestaShop Admin OTP & IP Guard** | PrestaShop 1.7 / 8.x / 9.x Back Office girişleri için RFC 6238 TOTP (Authenticator), E-posta OTP ve isteğe bağlı sabit IP/CIDR erişim listesi güvenlik modülü. | `v1.0.0` | [Depoyu İncele →](https://github.com/tayfun476/prestashop-admin-otp-ip-guard) |
-| **PrestaShop Müşteri OTP (2FA) Modülü** | PrestaShop 1.7 / 8.x / 9.x müşteri hesapları için isteğe bağlı veya herkese zorunlu E-posta OTP & Authenticator (TOTP) 2FA modülü. | `v1.0.0` | [Depoyu İncele →](https://github.com/tayfun476/prestashop-customer-otp-2fa) |
+| **CyberPanel Security Shield & AI Bot Blocker** | 3-Layer AI Bot Blocker (49+ bots edge-blocked on OpenLiteSpeed), Linux Rootkit Scanner, CPU Guard & Pro Enterprise Suite. | `v4.0.0` | [Explore →](https://github.com/tayfun476/cyberpanel-security-shield) |
+| **PrestaShop Admin OTP & IP Guard** | Back Office 2FA OTP (RFC 6238 TOTP Authenticator + Email OTP) & optional Static IP/CIDR Allowlist for PrestaShop 1.7 / 8.x / 9.x. | `v1.2.0` | [Explore →](https://github.com/tayfun476/prestashop-admin-otp-ip-guard) |
+| **PrestaShop Customer OTP (2FA) Guard** | Customer-facing 2FA (Email OTP + Authenticator TOTP) with Off / Optional / Force-All admin policies for PrestaShop 1.7 / 8.x / 9.x. | `v1.0.0` | [Explore →](https://github.com/tayfun476/prestashop-customer-otp-2fa) |
 
 ---
 
-### Teknoloji Yığını & Uzmanlık
+### Tech Stack / Teknoloji Yığını
 
 <p>
   <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3" />
@@ -53,7 +51,8 @@ Kurumsal web platformları, yüksek trafikli **PrestaShop** e-ticaret mimarileri
 
 ---
 
-### İletişim
+### Contact / İletişim
 
-- 🌐 **Web Sitesi:** [tayfuntaskin.com.tr](https://tayfuntaskin.com.tr)
-- ✉️ **Proje & İş Birliği:** [tayfuntaskin.com.tr/#iletisim](https://tayfuntaskin.com.tr/#iletisim)
+- 🌐 **Website:** [tayfuntaskin.com.tr](https://tayfuntaskin.com.tr)
+- ✉️ **Collaboration / İş Birliği:** [tayfuntaskin.com.tr/#iletisim](https://tayfuntaskin.com.tr/#iletisim)
+- 📍 **Location:** Istanbul, Türkiye
