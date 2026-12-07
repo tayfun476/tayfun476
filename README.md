@@ -34,6 +34,7 @@ Kurumsal web platformları, yüksek trafikli **PrestaShop** e-ticaret mimarileri
 | :--- | :--- | :---: | :---: |
 | **CyberPanel Security Shield & AI Bot Blocker** | OpenLiteSpeed `.htaccess` edge katmanında 49+ yapay zeka/SEO botunu PHP tetiklenmeden engelleyen 3 katmanlı güvenlik, Rootkit tarama, CPU Guard ve Pro Enterprise Suite paketi. | `v4.0.0` | [Depoyu İncele →](https://github.com/tayfun476/cyberpanel-security-shield) |
 | **PrestaShop Admin OTP & IP Guard** | PrestaShop 1.7 / 8.x / 9.x Back Office girişleri için RFC 6238 TOTP (Authenticator), E-posta OTP ve isteğe bağlı sabit IP/CIDR erişim listesi güvenlik modülü. | `v1.0.0` | [Depoyu İncele →](https://github.com/tayfun476/prestashop-admin-otp-ip-guard) |
+| **PrestaShop Müşteri OTP (2FA) Modülü** | PrestaShop 1.7 / 8.x / 9.x müşteri hesapları için isteğe bağlı veya herkese zorunlu E-posta OTP & Authenticator (TOTP) 2FA modülü. | `v1.0.0` | [Depoyu İncele →](https://github.com/tayfun476/prestashop-customer-otp-2fa) |
 
 ---
 
