@@ -30,7 +30,7 @@
 
 | Project / Proje | Description / Açıklama | Version | Repository |
 | :--- | :--- | :---: | :---: |
-| **CyberPanel Security Shield & AI Bot Blocker** | 3-Layer AI Bot Blocker (49+ bots edge-blocked on OpenLiteSpeed), Linux Rootkit Scanner, CPU Guard & Pro Enterprise Suite. | `v4.0.0` | [Explore →](https://github.com/tayfun476/cyberpanel-security-shield) |
+| **CyberPanel Security Shield & AI Bot Blocker** | 3-Layer AI Bot Blocker (49+ bots edge-blocked on OpenLiteSpeed), Linux Rootkit Scanner, CPU Guard & Pro Enterprise Suite. | `v4.1.0` | [Explore →](https://github.com/tayfun476/cyberpanel-security-shield) |
 | **PrestaShop Admin OTP & IP Guard** | Back Office 2FA OTP (RFC 6238 TOTP Authenticator + Email OTP) & optional Static IP/CIDR Allowlist for PrestaShop 1.7 / 8.x / 9.x. | `v1.2.0` | [Explore →](https://github.com/tayfun476/prestashop-admin-otp-ip-guard) |
 | **PrestaShop Customer OTP (2FA) Guard** | Customer-facing 2FA (Email OTP + Authenticator TOTP) with Off / Optional / Force-All admin policies for PrestaShop 1.7 / 8.x / 9.x. | `v1.0.0` | [Explore →](https://github.com/tayfun476/prestashop-customer-otp-2fa) |
 
